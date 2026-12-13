@@ -27,8 +27,10 @@ Satu tombol saja — **klik / sentuh / SPASI**:
 
 ## Isi repo
 
-- `index.html` — game lengkap satu file (canvas, tanpa aset eksternal,
-  tanpa dependensi). Buka langsung di browser.
+- `game/index.html` — game lengkap satu file (canvas, tanpa aset eksternal,
+  tanpa dependensi). Buka langsung di browser untuk main.
+- `main.ts` — entrypoint packaging: menyalin `game/` + `screenshots/` ke
+  folder output dan menulis `dossier.json` (`node main.ts`).
 - `screenshots/` — 4 tangkapan layar: judul + Mbah Lele melompat,
   tarik-menarik dengan meter senar, kartu ikan tertangkap, layar menang.
 - Tambahkan `?shot=1` … `?shot=4` pada URL untuk merender tiap adegan
